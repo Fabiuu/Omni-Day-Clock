@@ -1,0 +1,193 @@
+# Q-Day Clock
+## Ciência, risco e o imaginário do desconhecido
+
+Autoria: Fábio Henrique Correa
+Base: estudo e matriz v2.4. Síntese explicativa de 02/11/2026, sem nova revisão científica.
+
+## Um relógio para tornar o risco legível
+
+O Q-Day Clock é uma proposta conceitual de Fábio Henrique Correa para comunicar o avanço da computação quântica e sua relação com o risco criptográfico. Um único ponteiro percorre seis níveis: da Gênese, em 5:00, ao Q-Day, em 0:00. Quanto menor a distância simbólica até a meia-noite, maior a capacidade descrita pela escala.
+
+Os minutos são posições simbólicas, não duração real, probabilidade de ataque ou contagem regressiva. 3:00 não significa três anos, três minutos de execução nem metade do caminho científico já concluído. A escala organiza evidências e decisões; não transforma incerteza em uma data certa.
+
+A inspiração combina a ideia de patamares de domínio da Escala de Kardashev com a força comunicativa do Relógio do Juízo Final. Aqui o eixo é o domínio sobre a informação quântica, não energia de uma civilização. A adaptação e os seis níveis pertencem ao projeto; não são uma extensão oficial dessas referências.
+
+O objetivo é permitir que uma pessoa entenda o problema, que uma organização se prepare e que a OmniQuantum ofereça uma experiência educativa. Não é um padrão técnico, um indicador regulatório, uma certificação de segurança ou uma classificação oficial de fabricantes.
+
+## Como ler ciência, projeção e atmosfera
+
+[Demonstrado] identifica resultados publicados, reproduzíveis ou normas aprovadas, conforme as fontes da base. Não quer dizer que uma demonstração pequena resolva todos os requisitos de um nível.
+
+[Projeção] identifica metas, estimativas e cenários. [Conceitual] identifica as definições e decisões do próprio Q-Day Clock, inclusive limites e regras do ponteiro. [Especulativo] identifica ficção, linguagem simbólica e atmosfera, sem valor factual ou probatório.
+
+Esta apresentação sintetiza o estudo e a matriz v2.4 aceitos como base final provisória em 02/11/2026. Não é uma nova revisão científica nem uma atualização independente das fontes. As posições, números e cenários abaixo são os dessa edição. A autoria foi corrigida por solicitação do criador, sem mudar o método.
+
+## Os seis níveis
+
+### Nível 1 - Gênese | 5:00
+Histórico na v2.4: 2019–2021
+
+O ponto de partida é aprender a controlar sistemas quânticos ainda dominados pelo ruído. Dezenas de qubits físicos executam circuitos de demonstração, sem correção de erros útil.
+
+Critérios: A matriz registra qubits supercondutores e íons em operação e demonstrações em problemas sintéticos. A passagem seguinte exige mais capacidade física e evidência de proteção da informação, não apenas uma contagem maior.
+
+Taxa de referência: ≈ 10⁻² por porta física. N1–N2 são por porta física; N3–N6, por operação lógica: não comparar como uma série homogênea.
+
+Serve como referência de origem. Não representa capacidade prática de quebrar RSA-2048 ou ECC-256.
+
+[Especulativo] Um sinal aparece no ruído. Ainda não sabemos se é uma resposta ou apenas o eco da pergunta.
+
+### Nível 2 - Vantagem | 4:00
+Histórico na v2.4: 2022–2024
+
+Centenas de qubits físicos e as primeiras formas de informação lógica protegida abrem caminho para superar limites dos componentes isolados. Vantagem em uma tarefa específica não significa vantagem geral nem capacidade criptoanalítica.
+
+Critérios: A referência quantitativa é de pelo menos 500 qubits físicos no mesmo processador que demonstre supressão de erro abaixo do limiar. Vida útil lógica superior à física e repetição independente também fazem parte dos indicadores.
+
+Taxa de referência: ≈ 10⁻³ por porta física. N1–N2 são por porta física; N3–N6, por operação lógica: não comparar como uma série homogênea.
+
+O foco é acompanhar e preparar. Resultados de máquinas diferentes não podem ser somados para simular um processador que cumpra todos os requisitos.
+
+[Especulativo] O instrumento começa a distinguir o erro do silêncio. A sala continua escura, mas já não parece vazia.
+
+### Nível 3 - Estabilidade | 3:00
+Posição da base: provisória, 2024–2026
+
+A correção de erros protege a informação em janelas curtas. O avanço importante é de qualidade: preservar e operar qubits lógicos, em vez de apenas acrescentar componentes físicos.
+
+Critérios: A v2.4 pede erro lógico em torno de 10⁻⁴, supressão demonstrada em revisão por pares e qubits lógicos de mais de um fornecedor. A consolidação também depende de resolver o déficit conjuntivo herdado do Nível 2, com demonstração e validação independentes.
+
+Taxa de referência: ≈ 10⁻⁴ por operação lógica; faixa 10⁻³ a 10⁻⁵. N1–N2 são por porta física; N3–N6, por operação lógica: não comparar como uma série homogênea.
+
+É hora de planejar a migração criptográfica. A base não localizou demonstração pública de ameaça prática a RSA-2048 ou ECC-256 neste patamar.
+
+[Especulativo] Por um instante o fio deixa de oscilar. A imagem é nítida; o que existe além da moldura continua desconhecido.
+
+### Nível 4 - Escalabilidade | 2:00
+[Projeção] União de cenários: 2027–2033
+
+A proteção precisa sair das pequenas demonstrações e sustentar trabalho científico útil. O estudo descreve centenas a milhares de qubits lógicos, com tolerância a falhas contínua e utilidade reprodutível em química ou materiais.
+
+Critérios: Centenas de qubits lógicos, erro em torno de 10⁻⁶, utilidade científica demonstrada e operação tolerante a falhas por longos períodos. As regras gerais exigem todos os indicadores e pelo menos dois grupos independentes no patamar.
+
+Taxa de referência: ≈ 10⁻⁶ por operação lógica. N1–N2 são por porta física; N3–N6, por operação lógica: não comparar como uma série homogênea.
+
+O estudo classifica o risco como alto e prioriza PQC. Este nível não inclui a quebra de RSA-2048 nem a quebra de curvas curtas como critério adotado.
+
+[Especulativo] A máquina ganha salas, corredores e profundidade. O zumbido sugere uma linguagem, mas não oferece tradução.
+
+### Nível 5 - Proximidade Crítica | 1:00
+[Projeção] União de cenários: 2030–2036
+
+A ameaça deixa de ser apenas uma estimativa de recursos. Milhares de qubits lógicos sustentam a primeira demonstração verificada de quebra de criptografia de chave pública relevante.
+
+Critérios: A fronteira operacional da seção 2.1 é a primeira quebra de RSA-2048 ou ECC-256 por Shor em hardware tolerante a falhas, verificada por terceiros e executada em dias. A v2.4 trata esse evento como entrada no Nível 5, preservadas as demais regras de evidência.
+
+Taxa de referência: ≈ 10⁻⁷ por operação lógica; acima de 10⁻⁸ e até 10⁻⁷. N1–N2 são por porta física; N3–N6, por operação lógica: não comparar como uma série homogênea.
+
+Viabilidade técnica não equivale a uma capacidade industrial barata e repetível. Essa diferença separa o Nível 5 do Q-Day operacional.
+
+[Especulativo] A primeira porta cede. O que assusta não é o som da fechadura, mas a possibilidade de que outras já tenham sido abertas.
+
+### Nível 6 - Q-Day | 0:00
+[Projeção] Sem data fixa
+
+A meia-noite simboliza criptoanálise repetível e economicamente racional. A capacidade deixa de ser um evento isolado e passa a caber em operações reais.
+
+Critérios: Pelo menos dois alvos independentes quebrados, custo por ataque estimado e publicado e execução em horas, não dias. A âncora de ≥ 10⁶ qubits físicos é uma ordem de grandeza da matriz, não uma conversão automática para qubits lógicos nem um substituto do teste operacional.
+
+Taxa de referência: ≤ 10⁻⁸ por operação lógica. N1–N2 são por porta física; N3–N6, por operação lógica: não comparar como uma série homogênea.
+
+O risco se concentra nos sistemas vulneráveis ainda expostos. Não significa que toda criptografia acaba: AES-256 não recebe o mesmo ataque de Shor; sob o modelo de Grover discutido no estudo, seu escopo de resistência é diferente, sem garantia absoluta de segurança.
+
+[Especulativo] O mostrador chega à meia-noite. Não anuncia o fim do mundo: revela quanto dele dependia de uma porta que julgávamos impossível de abrir.
+
+## Por que estamos em 3:00, provisoriamente
+
+A decisão da v2.4 é manter o Nível 3, Estabilidade, provisório. A correção de erros apresenta avanços qualitativos, mas o critério conjuntivo anterior permanece incompleto: pelo menos 500 qubits físicos e supressão abaixo do limiar precisam aparecer no mesmo processador. Não basta encontrar uma dessas qualidades em cada máquina.
+
+O Willow é registrado na base com 105 qubits físicos e supressão abaixo do limiar revisada por pares: cumpre a qualidade, mas não a quantidade. O Condor tem 1.121 qubits físicos, porém a base não localizou supressão abaixo do limiar no mesmo processador em publicação revisada. Ausência localizada na revisão não é prova de impossibilidade.
+
+Os resultados Microsoft/Quantinuum e Microsoft/Atom Computing reforçam a informação lógica protegida e a diversidade de fornecedores. Não autorizam confundir erro de circuito melhor que o físico com supressão abaixo do limiar demonstrada por escalonamento do código. Do mesmo modo, qubits com detecção de erro não são automaticamente equivalentes aos totalmente corrigidos.
+
+A seção 6.3 pede validação independente do requisito conjunto e um segundo processador de fornecedor independente no patamar para consolidar a posição. Se o critério for aplicado com rigidez à evidência da edição, a alternativa explicitada na base é 4:00, na saída do Nível 2. O rótulo provisório mantém essa ressalva visível, em vez de escondê-la.
+
+## O que faz o ponteiro se mover
+
+Avançar exige demonstração verificável: revisão por pares ou reprodução por grupo independente, todos os indicadores do nível seguinte e pelo menos dois grupos independentes no mesmo patamar. A posição provisória é uma exceção declarada, não licença para ignorar critérios. Anúncios, promessas, investimentos ou roadmaps entram como contexto, não como avanço automático.
+
+Recuar é possível por refutação de evidência, por adoção de algoritmos pós-quânticos na maior parte do tráfego crítico de uma jurisdição ou por mitigação estrutural, como inventário, cripto-agilidade comprovada e prazos aprovados. A dimensão organizacional atua sobre o mesmo ponteiro; não cria um segundo relógio.
+
+Cada recomendação de mudança precisa registrar evidência, critério atendido, limites e motivo. A revisão mensal prevista a partir de dezembro de 2026 pode recomendar manter, avançar ou recuar. Posições como 3,1 ou 3,5 são ideias ainda sem regra adotada: não devem aparecer como medição estabelecida.
+
+O recuo não apaga exposição passada. Uma migração protege o tráfego futuro, mas não retira cópias de dados cifrados que já tenham sido capturadas. Captura não prova decifração: representa exposição potencial se o sigilo ainda importar quando um ataque aplicável se tornar viável.
+
+## O risco não começa na meia-noite
+
+Qubits físicos são os componentes de hardware; qubits lógicos são informação protegida por correção de erros. Não existe conversão universal por regra de três. Quantidade de qubits, taxa de erro, operações executáveis, tempo e custo precisam ser lidos juntos.
+
+No modelo do estudo, o algoritmo de Shor ameaça problemas matemáticos usados em RSA e criptografia de curvas elípticas. Rodar versões pequenas de demonstração não prova capacidade de quebrar RSA-2048 ou ECC-256. Dobrar uma chave de RSA não é a mesma estratégia de resistência que migrar para algoritmos pós-quânticos.
+
+A ameaça de “colher agora, decifrar depois” consiste em guardar tráfego cifrado e tentar abri-lo no futuro. A condição de planejamento atribuída a Mosca é X + Y > Z: X é o tempo exigido de sigilo, Y o tempo de migração e Z o tempo até capacidade quântica operacional. Se a soma exceder o horizonte, esperar pela máquina pode ser tarde. Z é incerto: a expressão organiza o risco, não prevê o Q-Day.
+
+O impacto depende do sistema. No exemplo de Bitcoin tratado na base, derivar chaves privadas de chaves públicas expostas pode permitir roubo de fundos. Isso não equivale automaticamente a reescrever o histórico protegido por prova de trabalho. Evitar a frase “toda criptografia será quebrada” é parte do rigor do projeto.
+
+## Preparar antes de precisar
+
+1. Inventariar: localizar algoritmos, certificados, chaves, bibliotecas, firmware e dependências, com responsáveis e tempo de sigilo dos dados.
+
+2. Priorizar: começar por informação de sigilo longo, ativos de vida útil longa e sistemas cuja troca é lenta ou difícil. O nível global não substitui a avaliação da exposição de cada organização.
+
+3. Migrar: a base destaca ML-KEM para encapsulamento de chaves, ML-DSA e SLH-DSA para assinaturas, nos FIPS 203, 204 e 205. A escolha e a implantação dependem dos protocolos e do contexto; trocar o nome de um algoritmo não basta.
+
+4. Testar e governar: validar interoperabilidade e desempenho, manter cripto-agilidade e acompanhar evidências. Prazos normativos e metas corporativas são referências de planejamento, não datas de um ataque. O relógio é uma camada de comunicação, não substituto de engenharia de segurança.
+
+## Datas são cenários, não promessas
+
+A v2.4 organiza cenários acelerado, moderado e conservador. O moderado é a base de leitura; as janelas amplas dos níveis são a união dos cenários. Não são intervalos estatísticos, probabilidades calculadas nem compromissos de entrega. Um marco só é alcançado quando suas condições forem demonstradas.
+
+Nível 4: acelerado 2027–2028; moderado 2029–2031; conservador 2031–2033. Nível 5: acelerado 2030–2031; moderado 2032–2034; conservador 2034–2036. Q-Day nos cenários: acelerado 2032–2033; moderado 2034–2036; conservador 2036–2038. A entrada no Nível 6 continua sem data fixa.
+
+O gráfico compara apenas as faixas de planejamento da edição. Não desenha uma trajetória de progresso contínuo, não projeta uma velocidade do ponteiro e não atribui certeza a nenhum ano.
+
+## A identidade artística faz parte do conceito
+
+[Especulativo] O relógio é um instrumento diante do desconhecido. A cada patamar cresce a sensação de que a humanidade aprendeu a abrir uma porta sem saber o tamanho da sala seguinte. A inquietação vem da escala, da espera e das possibilidades ainda inimagináveis, não da afirmação de uma catástrofe inevitável.
+
+A direção artística atravessa os seis níveis: mistério, temor, horror cósmico e fascínio científico. Lovecraft e o Necronomicon orientam a sensação de conhecimento incompleto e de vastidão; Nostradamus funciona como referência poética de presságio, nunca como fonte de previsão. Kardashev contribui como referência de escala e progressão, com função conceitual distinta da ficção.
+
+Na OmniQuantum, essa identidade pode conversar com azul-noite e grafite, ciano e violeta, instrumentos futuristas, geometria incompleta e profundidade cósmica. É uma direção de projeto, não um layout já aprovado. O horror não deve transformar um resultado científico em prova de seres, forças ocultas ou eventos sobrenaturais.
+
+Cada nível pode ter uma atmosfera própria, mas deve manter hora, critérios e status legíveis. Movimento, som e brilho não podem substituir informação nem tornar a experiência inacessível. Respeitar redução de movimento e não depender de cor ou áudio são recomendações de design, não novos critérios científicos.
+
+## Da explicação à experiência OmniQuantum
+
+A experiência futura deve permitir explorar os seis níveis sem confundir o nível visitado com a posição vigente. Ao abrir o Nível 6, por exemplo, o leitor estaria estudando um cenário: o relógio atual continuaria mostrando 3:00, provisório. A indicação permanente dessa diferença evita uma falsa atualização.
+
+Cada nível pode apresentar uma explicação simples, critérios técnicos, evidências ou cenários, impacto e trecho artístico identificado. A posição atual deve mostrar por que é provisória e o que falta comprovar. Uma área de método e histórico pode explicar quem avaliou, quando e por qual razão houve manutenção, avanço ou recuo.
+
+Esta é uma orientação de conteúdo para uma futura publicação, não a implementação do site. O estudo e a matriz continuam sendo a base de consulta detalhada; o design final será avaliado à parte. Nenhum ponteiro deve mudar por animação, seleção de usuário ou interpretação automática de uma manchete.
+
+## Texto de orientação para outra IA
+
+Use esta apresentação e, quando disponíveis, o estudo e a matriz Q-Day Clock v2.4 como referência. Crie uma proposta visual ou adapte a imagem fornecida ao conceito, com autoria de Fábio Henrique Correa. Preserve os seis níveis e suas posições: Gênese 5:00; Vantagem 4:00; Estabilidade 3:00; Escalabilidade 2:00; Proximidade Crítica 1:00; Q-Day 0:00.
+
+Mostre como posição vigente Nível 3, Estabilidade, provisório. Trate os minutos como metáfora e as datas futuras como cenários. Não invente evidências, não altere critérios e não apresente 3,1 ou 3,5 como posições oficiais. Separe sempre [Demonstrado], [Projeção], [Conceitual] e [Especulativo].
+
+Mantenha mistério, horror cósmico e possibilidades inimagináveis ao longo de todo o projeto. Use as referências literárias como atmosfera, sem alegações sobrenaturais ou profecias factuais. Preserve leitura, hierarquia e acessibilidade. Se adaptar uma imagem, descreva quais elementos são reinterpretados e quais informações do relógio continuam explícitas.
+
+Entregue uma proposta para revisão. Não publique, não transforme navegação em atualização científica e não acrescente licença de reutilização. Se houver divergência entre esta síntese e os documentos-base, indique o ponto e preserve a ressalva, em vez de inventar uma solução.
+
+## Proveniência e referências
+
+Documento de apresentação derivado do estudo Q-Day Clock v2.4 e da Matriz Técnica v2.4. Para o método, consultar especialmente as seções 2.1 e 6.1–6.4 do estudo. As fontes primárias estão listadas nos documentos-base; esta síntese não afirma tê-las atualizado.
+
+Referências selecionadas da base:
+- Shor: https://doi.org/10.1137/S0097539795293172
+- Correção abaixo do limiar (Willow): https://doi.org/10.1038/s41586-024-08449-y
+- Mosca: https://doi.org/10.1109/MSP.2018.3761723
+- FIPS 203: https://doi.org/10.6028/NIST.FIPS.203
+- FIPS 204: https://doi.org/10.6028/NIST.FIPS.204
+- FIPS 205: https://doi.org/10.6028/NIST.FIPS.205
+
+Sem afiliação oficial com as instituições citadas. Nenhuma licença de reutilização é concedida por esta apresentação.

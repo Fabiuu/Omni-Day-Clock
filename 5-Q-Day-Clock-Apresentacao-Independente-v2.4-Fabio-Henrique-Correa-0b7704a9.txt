@@ -1,0 +1,24 @@
+Q-DAY CLOCK - RELÓGIO DO DIA Q
+Autoria: Fábio Henrique Correa
+Síntese da base v2.4 - 02/11/2026. Sem nova revisão científica.
+
+O Q-Day Clock é um relógio simbólico de seis níveis para comunicar o avanço da computação quântica e o risco à criptografia. Inspira-se na Escala de Kardashev e no Relógio do Juízo Final, sem vínculo oficial. Serve à educação e ao planejamento de segurança, não como padrão técnico ou previsão reconhecida. Os minutos indicam posições conceituais, não tempo restante, probabilidade ou porcentagem de progresso.
+
+OS SEIS NÍVEIS
+1. Gênese, 5:00: controle inicial de qubits físicos, ruído elevado e circuitos de demonstração.
+2. Vantagem, 4:00: tarefas específicas e primeiros avanços de proteção; exige ≥500 qubits físicos e supressão de erros abaixo do limiar no mesmo processador.
+3. Estabilidade, 3:00: informação lógica protegida e correção de erros em janelas curtas; posição provisória da v2.4.
+4. Escalabilidade, 2:00: centenas a milhares de qubits lógicos, tolerância a falhas contínua e utilidade científica reproduzível, sem exigir quebra de RSA-2048.
+5. Proximidade Crítica, 1:00: primeira quebra de RSA-2048 ou ECC-256 por Shor em hardware tolerante a falhas, verificada por terceiros e executada em dias.
+6. Q-Day, 0:00: criptoanálise repetível e economicamente racional, com dois alvos independentes quebrados, custo publicado e execução em horas.
+
+COMO FUNCIONA
+A avaliação combina qubits lógicos, correção de erros, fidelidade, operações, recursos, tempo e custo de ataque. Qubits físicos não se convertem automaticamente em lógicos. Avançar exige todos os indicadores do patamar, evidência revisada por pares ou reprodução independente e pelo menos dois grupos independentes. Anúncios e roadmaps não bastam. Refutação de evidências e mitigação, como migração pós-quântica, podem justificar recuo, sem apagar exposição passada.
+
+A posição 3:00 é uma exceção explícita: há progresso qualitativo, mas falta comprovar e validar independentemente o requisito conjunto herdado do Nível 2. A aplicação estrita permite 4:00. Portanto, 3:00 não é uma posição consolidada nem uma atualização científica de hoje.
+
+RISCO, PREPARAÇÃO E LIMITES
+Shor ameaça RSA e curvas elípticas; não significa quebrar toda criptografia. AES-256 tem outro modelo de ameaça, sem garantia absoluta. "Colher agora, decifrar depois" torna urgente proteger dados de sigilo longo: inventariar dependências, priorizar riscos, testar migração pós-quântica e manter cripto-agilidade. A base destaca ML-KEM, ML-DSA e SLH-DSA. Datas são cenários, não previsões: N4, 2027–2033; N5, 2030–2036; Q-Day, 2032–2038 nos cenários, mas sem data fixa.
+
+IDENTIDADE ARTÍSTICA
+Mistério, horror cósmico e fascínio científico atravessam os níveis. Lovecraft, Necronomicon e Nostradamus são referências artísticas, nunca provas ou profecias. Na experiência futura do relógio, explorar os níveis não altera a posição vigente. A apresentação deve ser acessível e distinguir o que é demonstrado, projeção, conceito ou especulação. Essa experiência ainda é uma proposta, não algo implementado. Esta síntese reúne o núcleo do projeto, não toda a documentação técnica.
