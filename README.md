@@ -1,103 +1,103 @@
 # Q-Day Clock
-### Ciência, risco e o imaginário do desconhecido
+### Science, risk and the imagination of the unknown
 
-**Um relógio simbólico de seis níveis para tornar o risco quântico legível.**
+**A symbolic six-level clock to make quantum risk readable.**
 
-![Q-Day Clock: ciência, risco e o imaginário do desconhecido](1-capa-qday.png)
+![Q-Day Clock: science, risk and the imagination of the unknown](1-capa-qday.png)
 
-**Autoria: Fábio Henrique Correa**  
-Base v2.4 · Apresentação de 02/11/2026 · Sem nova revisão científica
+**Author: Fábio Henrique**  
+v2.4 base · Presentation of 11/02/2026 · No new scientific review
 
-[Apresentação em PDF](3-Q-Day-Clock-Apresentacao-ea3f2fc8.pdf) · [Leitura rápida](5-Q-Day-Clock-Apresentacao-Independente-v2.4-Fabio-Henrique-Correa-0b7704a9.txt) · [Estudo](1-Q-Day-Clock-v2.4-Estudo-Fabio-11c09760.docx) · [Matriz técnica](2-Q-Day-Clock-v2.4-Matriz-Fabio-7d00f8d7.xlsx)
+[PDF presentation](3-Q-Day-Clock-Apresentacao-ea3f2fc8.pdf) · [Quick read](5-Q-Day-Clock-Apresentacao-Independente-v2.4-Fabio-Henrique-0b7704a9.txt) · [Study](1-Q-Day-Clock-v2.4-Estudo-Fabio-11c09760.docx) · [Technical matrix](2-Q-Day-Clock-v2.4-Matriz-Fabio-7d00f8d7.xlsx)
 
-> **O risco não começa na meia-noite.** Dados cifrados hoje podem ser coletados para uma tentativa futura de decifração. Preparar a migração não depende de saber a data do Q-Day.
+> **The risk doesn't start at midnight.** Data encrypted today can be collected for a future decryption attempt. Preparing the migration doesn't depend on knowing the date of Q-Day.
 
-## Um instrumento diante do desconhecido
+## An instrument facing the unknown
 
-O Q-Day Clock é uma proposta conceitual para comunicar o avanço da computação quântica e sua relação com o risco à criptografia. A escala vai da Gênese, em 5:00, ao Q-Day, em 0:00. Inspira-se na Escala de Kardashev e no Relógio do Juízo Final, sem vínculo oficial com essas referências.
+The Q-Day Clock is a conceptual proposal to communicate the advance of quantum computing and its relationship with the risk to cryptography. The scale runs from Genesis, at 5:00, to Q-Day, at 0:00. It is inspired by the Kardashev Scale and the Doomsday Clock, with no official tie to those references.
 
-Os minutos são **posições simbólicas**. Não representam tempo restante, probabilidade de ataque ou porcentagem de progresso. O projeto serve à educação e ao planejamento de segurança: não é padrão técnico, certificação ou previsão reconhecida.
+The minutes are **symbolic positions**. They do not represent remaining time, probability of attack or percentage of progress. The project serves education and security planning: it is not a technical standard, a certification or a recognized forecast.
 
-## Posição da base: 3:00, provisória
+## Base position: 3:00, provisional
 
-**Nível 3 - Estabilidade.** A v2.4 mantém essa posição por avanços qualitativos de correção de erros, mas registra uma lacuna: falta comprovar e validar independentemente o requisito conjunto herdado do Nível 2. Pelo menos 500 qubits físicos e supressão de erro abaixo do limiar devem aparecer **no mesmo processador**. Não é válido somar qualidades de máquinas diferentes.
+**Level 3 - Stability.** v2.4 keeps this position because of qualitative advances in error correction, but records a gap: the combined requirement inherited from Level 2 still lacks independent proof and validation. At least 500 physical qubits and below-threshold error suppression must appear **in the same processor**. Adding qualities from different machines is not valid.
 
-A aplicação estrita dos critérios admite **4:00**, na saída do Nível 2. Portanto, 3:00 não é uma posição consolidada nem uma atualização científica realizada na data desta apresentação.
+A strict application of the criteria admits **4:00**, at the exit of Level 2. Therefore, 3:00 is not a consolidated position nor a scientific update performed on the date of this presentation.
 
-## Os seis níveis
+## The six levels
 
-![Escala conceitual do Q-Day Clock, de 5:00 a 0:00](2-escala-qday.png)
+![Conceptual scale of the Q-Day Clock, from 5:00 to 0:00](2-escala-qday.png)
 
-| Nível | Posição | O que muda |
+| Level | Position | What changes |
 | :--- | :--- | :--- |
-| **1 · Gênese** | 5:00 | Controle inicial de qubits físicos, ruído elevado e circuitos de demonstração. |
-| **2 · Vantagem** | 4:00 | Tarefas específicas e primeiros avanços de proteção. Exige ≥500 qubits físicos e supressão abaixo do limiar no mesmo processador. |
-| **3 · Estabilidade** | 3:00 | Informação lógica protegida e correção de erros em janelas curtas. Posição provisória da v2.4. |
-| **4 · Escalabilidade** | 2:00 | Centenas a milhares de qubits lógicos, tolerância a falhas contínua e utilidade científica reproduzível. Não exige quebra de RSA-2048. |
-| **5 · Proximidade Crítica** | 1:00 | Primeira quebra de RSA-2048 ou ECC-256 por Shor em hardware tolerante a falhas, verificada por terceiros e executada em dias. |
-| **6 · Q-Day** | 0:00 | Criptoanálise repetível e economicamente racional: dois alvos independentes quebrados, custo publicado e execução em horas. |
+| **1 · Genesis** | 5:00 | Initial control of physical qubits, high noise and demonstration circuits. |
+| **2 · Advantage** | 4:00 | Specific tasks and the first protection advances. Requires ≥500 physical qubits and below-threshold suppression in the same processor. |
+| **3 · Stability** | 3:00 | Protected logical information and error correction in short windows. Provisional position of v2.4. |
+| **4 · Scalability** | 2:00 | Hundreds to thousands of logical qubits, continuous fault tolerance and reproducible scientific utility. Does not require breaking RSA-2048. |
+| **5 · Critical Proximity** | 1:00 | First break of RSA-2048 or ECC-256 by Shor on fault-tolerant hardware, verified by third parties and executed in days. |
+| **6 · Q-Day** | 0:00 | Repeatable and economically rational cryptanalysis: two independent targets broken, published cost and execution in hours. |
 
-A tabela resume o método. Os requisitos completos, taxas e ressalvas estão no estudo e na matriz.
+The table summarizes the method. The full requirements, rates and caveats are in the study and the matrix.
 
-## O que faz o ponteiro se mover
+## What makes the hand move
 
-A avaliação combina qubits lógicos, correção de erros, fidelidade, operações, recursos, tempo e custo de ataque. **Qubits físicos não se convertem automaticamente em qubits lógicos.**
+The assessment combines logical qubits, error correction, fidelity, operations, resources, and attack time and cost. **Physical qubits do not automatically convert into logical qubits.**
 
-Avançar exige todos os indicadores do patamar, evidência revisada por pares ou reprodução independente e pelo menos dois grupos independentes. Anúncios e roadmaps não bastam. A posição provisória é uma exceção declarada, não uma dispensa geral de critérios.
+Advancing requires every indicator of the tier, peer-reviewed evidence or independent reproduction, and at least two independent groups. Announcements and roadmaps are not enough. The provisional position is a declared exception, not a general waiver of criteria.
 
-Refutação de evidências e mitigação, como migração pós-quântica, podem justificar recuo. O recuo não apaga exposição passada: proteger tráfego futuro não remove cópias já capturadas.
+Refutation of evidence and mitigation, such as post-quantum migration, can justify moving back. Moving back does not erase past exposure: protecting future traffic does not remove copies already captured.
 
-## Preparar antes de precisar
+## Prepare before you need to
 
-Shor ameaça RSA e curvas elípticas, não toda a criptografia. AES-256 tem outro modelo de ameaça, sem garantia absoluta. O risco de "colher agora, decifrar depois" exige atenção especial aos dados que precisam permanecer secretos por muitos anos.
+Shor threatens RSA and elliptic curves, not all of cryptography. AES-256 has a different threat model, with no absolute guarantee. The "harvest now, decrypt later" risk demands special attention to data that must remain secret for many years.
 
-- **Inventariar** algoritmos, certificados, chaves, bibliotecas e dependências.
-- **Priorizar** dados de sigilo longo e sistemas cuja troca é lenta.
-- **Testar a migração pós-quântica**, com interoperabilidade, desempenho e governança.
-- **Manter cripto-agilidade** e acompanhar evidências, não apenas manchetes.
+- **Inventory** algorithms, certificates, keys, libraries and dependencies.
+- **Prioritize** long-secrecy data and systems whose replacement is slow.
+- **Test the post-quantum migration**, with interoperability, performance and governance.
+- **Keep crypto-agility** and follow the evidence, not just the headlines.
 
-A base destaca ML-KEM, ML-DSA e SLH-DSA. O relógio comunica risco; não substitui engenharia de segurança nem avaliação de cada organização.
+The base highlights ML-KEM, ML-DSA and SLH-DSA. The clock communicates risk; it does not replace security engineering nor each organization's own assessment.
 
-## Cenários não são previsões
+## Scenarios are not predictions
 
-As janelas da v2.4 são a união dos cenários acelerado, moderado e conservador. Não são intervalos estatísticos ou probabilidades calculadas.
+The v2.4 windows are the union of the accelerated, moderate and conservative scenarios. They are not statistical intervals or calculated probabilities.
 
-| Marco | União dos cenários da v2.4 |
+| Milestone | Union of the v2.4 scenarios |
 | :--- | :--- |
-| Nível 4 | 2027–2033 |
-| Nível 5 | 2030–2036 |
-| Q-Day nos cenários | 2032–2038 |
+| Level 4 | 2027–2033 |
+| Level 5 | 2030–2036 |
+| Q-Day in the scenarios | 2032–2038 |
 
-**A entrada no Nível 6 continua sem data fixa.** Um marco só é alcançado quando suas condições forem demonstradas. Nenhuma animação, escolha visual ou manchete muda o ponteiro.
+**Entry into Level 6 still has no fixed date.** A milestone is only reached when its conditions are demonstrated. No animation, visual choice or headline moves the hand.
 
-## Mistério sem confundir ficção com evidência
+## Mystery without confusing fiction with evidence
 
-![Arte original ilustrativa do relógio](3-relogio-original.png)
+![Original illustrative art of the clock](3-relogio-original.png)
 
-*Arte especulativa recuperada da apresentação em PDF. O mostrador ilustrado não é um diagrama técnico nem indica a posição vigente.*
+*Speculative art recovered from the PDF presentation. The illustrated dial is not a technical diagram nor does it indicate the current position.*
 
-Mistério, horror cósmico e fascínio científico atravessam o projeto. Lovecraft, o Necronomicon e Nostradamus são referências artísticas, nunca provas, profecias ou evidências de fenômenos sobrenaturais.
+Mystery, cosmic horror and scientific fascination run through the project. Lovecraft, the Necronomicon and Nostradamus are artistic references, never proofs, prophecies or evidence of supernatural phenomena.
 
-A experiência futura propõe explorar os seis níveis com explicações, critérios, impacto e atmosfera própria, distinguindo o nível visitado da posição vigente. **É uma proposta, não uma experiência já implementada.** Hora, critérios e status precisam continuar acessíveis, sem depender apenas de cor, movimento ou som.
+The future experience proposes exploring the six levels with explanations, criteria, impact and an atmosphere of their own, distinguishing the visited level from the current position. **It is a proposal, not an already implemented experience.** Time, criteria and status must remain accessible, without depending only on color, movement or sound.
 
-O conteúdo distingue quatro registros: **Demonstrado**, **Projeção**, **Conceitual** e **Especulativo**. A força visual não muda o peso da evidência.
+The content distinguishes four registers: **Demonstrated**, **Projection**, **Conceptual** and **Speculative**. Visual force does not change the weight of the evidence.
 
-## Arquivos para ler, conferir e baixar
+## Files to read, check and download
 
-| Arquivo | Uso |
+| File | Use |
 | :--- | :--- |
-| [Estudo v2.4 · DOCX](1-Q-Day-Clock-v2.4-Estudo-Fabio-11c09760.docx) | Método, critérios, discussão e fontes. |
-| [Matriz técnica v2.4 · XLSX](2-Q-Day-Clock-v2.4-Matriz-Fabio-7d00f8d7.xlsx) | Indicadores, dados, fórmulas e cenários da base. |
-| [Apresentação completa · PDF](3-Q-Day-Clock-Apresentacao-ea3f2fc8.pdf) | Explicação visual em oito páginas. |
-| [Apresentação completa · TXT](4-Q-Day-Clock-Apresentacao-cfa098b8.txt) | Conteúdo explicativo em formato portátil. |
-| [Apresentação independente e curta · TXT](5-Q-Day-Clock-Apresentacao-Independente-v2.4-Fabio-Henrique-Correa-0b7704a9.txt) | Leitura rápida, encaminhamento e uso como contexto. |
+| [Study v2.4 · DOCX](1-Q-Day-Clock-v2.4-Estudo-Fabio-11c09760.docx) | Method, criteria, discussion and sources. |
+| [Technical matrix v2.4 · XLSX](2-Q-Day-Clock-v2.4-Matriz-Fabio-7d00f8d7.xlsx) | Indicators, data, formulas and the base scenarios. |
+| [Full presentation · PDF](3-Q-Day-Clock-Apresentacao-ea3f2fc8.pdf) | Visual explanation in eight pages. |
+| [Full presentation · TXT](4-Q-Day-Clock-Apresentacao-cfa098b8.txt) | Explanatory content in portable format. |
+| [Short standalone presentation · TXT](5-Q-Day-Clock-Apresentacao-Independente-v2.4-Fabio-Henrique-0b7704a9.txt) | Quick read, forwarding and use as context. |
 
-Abra o arquivo para usar a opção de download do GitHub. O menu **Code → Download ZIP** baixa o repositório completo. Os arquivos atuais preservam a autoria Fábio Henrique Correa. Resumos substituídos não integram este acervo.
+Open the file to use GitHub's download option. The **Code → Download ZIP** menu downloads the full repository. The current files preserve the Fábio Henrique authorship. Replaced summaries are not part of this collection.
 
-## Fontes e limites
+## Sources and limits
 
-Esta apresentação deriva dos documentos-base v2.4, sem atualizar independentemente suas fontes. Para o método, consultar especialmente as seções 2.1 e 6.1–6.4 do estudo.
+This presentation derives from the v2.4 base documents, without independently updating their sources. For the method, see especially sections 2.1 and 6.1–6.4 of the study.
 
-Referências selecionadas da base: [Shor](https://doi.org/10.1137/S0097539795293172), [correção abaixo do limiar](https://doi.org/10.1038/s41586-024-08449-y), [Mosca](https://doi.org/10.1109/MSP.2018.3761723), [FIPS 203](https://doi.org/10.6028/NIST.FIPS.203), [FIPS 204](https://doi.org/10.6028/NIST.FIPS.204) e [FIPS 205](https://doi.org/10.6028/NIST.FIPS.205).
+Selected references from the base: [Shor](https://doi.org/10.1137/S0097539795293172), [below-threshold correction](https://doi.org/10.1038/s41586-024-08449-y), [Mosca](https://doi.org/10.1109/MSP.2018.3761723), [FIPS 203](https://doi.org/10.6028/NIST.FIPS.203), [FIPS 204](https://doi.org/10.6028/NIST.FIPS.204) and [FIPS 205](https://doi.org/10.6028/NIST.FIPS.205).
 
-Sem afiliação oficial com as instituições citadas. Disponibilidade pública para consulta e download não concede licença de reutilização.
+No official affiliation with the cited institutions. Public availability for consultation and download does not grant a reuse license.
