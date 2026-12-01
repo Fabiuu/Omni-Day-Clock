@@ -1,12 +1,12 @@
 # Q-Day Clock
 ## Ciência, risco e o imaginário do desconhecido
 
-Autoria: Fábio Henrique Correa
+Autoria: Fábio Henrique
 Base: estudo e matriz v2.4. Síntese explicativa de 02/11/2026, sem nova revisão científica.
 
 ## Um relógio para tornar o risco legível
 
-O Q-Day Clock é uma proposta conceitual de Fábio Henrique Correa para comunicar o avanço da computação quântica e sua relação com o risco criptográfico. Um único ponteiro percorre seis níveis: da Gênese, em 5:00, ao Q-Day, em 0:00. Quanto menor a distância simbólica até a meia-noite, maior a capacidade descrita pela escala.
+O Q-Day Clock é uma proposta conceitual de Fábio Henrique para comunicar o avanço da computação quântica e sua relação com o risco criptográfico. Um único ponteiro percorre seis níveis: da Gênese, em 5:00, ao Q-Day, em 0:00. Quanto menor a distância simbólica até a meia-noite, maior a capacidade descrita pela escala.
 
 Os minutos são posições simbólicas, não duração real, probabilidade de ataque ou contagem regressiva. 3:00 não significa três anos, três minutos de execução nem metade do caminho científico já concluído. A escala organiza evidências e decisões; não transforma incerteza em uma data certa.
 
@@ -170,7 +170,7 @@ Esta é uma orientação de conteúdo para uma futura publicação, não a imple
 
 ## Texto de orientação para outra IA
 
-Use esta apresentação e, quando disponíveis, o estudo e a matriz Q-Day Clock v2.4 como referência. Crie uma proposta visual ou adapte a imagem fornecida ao conceito, com autoria de Fábio Henrique Correa. Preserve os seis níveis e suas posições: Gênese 5:00; Vantagem 4:00; Estabilidade 3:00; Escalabilidade 2:00; Proximidade Crítica 1:00; Q-Day 0:00.
+Use esta apresentação e, quando disponíveis, o estudo e a matriz Q-Day Clock v2.4 como referência. Crie uma proposta visual ou adapte a imagem fornecida ao conceito, com autoria de Fábio Henrique. Preserve os seis níveis e suas posições: Gênese 5:00; Vantagem 4:00; Estabilidade 3:00; Escalabilidade 2:00; Proximidade Crítica 1:00; Q-Day 0:00.
 
 Mostre como posição vigente Nível 3, Estabilidade, provisório. Trate os minutos como metáfora e as datas futuras como cenários. Não invente evidências, não altere critérios e não apresente 3,1 ou 3,5 como posições oficiais. Separe sempre [Demonstrado], [Projeção], [Conceitual] e [Especulativo].
 

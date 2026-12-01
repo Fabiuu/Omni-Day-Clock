@@ -1,5 +1,5 @@
 Q-DAY CLOCK - RELÓGIO DO DIA Q
-Autoria: Fábio Henrique Correa
+Autoria: Fábio Henrique
 Síntese da base v2.4 - 02/11/2026. Sem nova revisão científica.
 
 O Q-Day Clock é um relógio simbólico de seis níveis para comunicar o avanço da computação quântica e o risco à criptografia. Inspira-se na Escala de Kardashev e no Relógio do Juízo Final, sem vínculo oficial. Serve à educação e ao planejamento de segurança, não como padrão técnico ou previsão reconhecida. Os minutos indicam posições conceituais, não tempo restante, probabilidade ou porcentagem de progresso.
